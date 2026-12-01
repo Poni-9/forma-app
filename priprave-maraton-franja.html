@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Priprave na Maraton Franja: plan po tednih in kalkulator</title>
+<meta name="description" content="Vpiši datum, traso (156 ali 97 km) in koliko zdaj voziš: dobiš razpored po tednih z urami in najdaljšo vožnjo do starta. Brezplačno, brez prijave."/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="FORMAI"/>
+<meta property="og:url" content="https://formai.si/priprave-maraton-franja.html"/>
+<meta property="og:title" content="Priprave na Maraton Franja: plan po tednih in kalkulator"/>
+<meta property="og:description" content="Vpiši datum, traso (156 ali 97 km) in koliko zdaj voziš: dobiš razpored po tednih z urami in najdaljšo vožnjo do starta. Brezplačno, brez prijave."/>
+<meta property="og:image" content="https://formai.si/og.png?v=3"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://formai.si/#organization", "name": "FORMAI", "url": "https://formai.si/", "logo": "https://formai.si/icons/icon-512-v2.png", "email": "podpora@formai.si", "sameAs": ["https://www.instagram.com/formai.si/"]}, {"@type": "WebSite", "@id": "https://formai.si/#website", "url": "https://formai.si/", "name": "FORMAI"}, {"@type": "Article", "@id": "https://formai.si/priprave-maraton-franja.html#article", "headline": "Priprave na Maraton Franja: plan po tednih in kalkulator", "description": "Vpiši datum, traso (156 ali 97 km) in koliko zdaj voziš: dobiš razpored po tednih z urami in najdaljšo vožnjo do starta. Brezplačno, brez prijave.", "inLanguage": "sl", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "author": {"@id": "https://formai.si/#organization"}, "publisher": {"@id": "https://formai.si/#organization"}, "mainEntityOfPage": "https://formai.si/priprave-maraton-franja.html", "image": "https://formai.si/og.png?v=3"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Koliko tednov prej moram začeti?", "acceptedAnswer": {"@type": "Answer", "text": "Kdor že vozi 3 do 4 ure na teden, se na mali maraton pripravi v 10 do 12 tednih, na velikega v 16 do 20. Kdor začenja skoraj iz nič, naj si vzame kakšen mesec več."}}, {"@type": "Question", "name": "Koliko ur na teden rabim?", "acceptedAnswer": {"@type": "Answer", "text": "Za mali maraton večini zadošča 5 do 7 ur v najtežjih tednih, za velikega 8 do 12. Pomembnejše od enega rekordnega tedna je, da voziš redno več mesecev."}}, {"@type": "Question", "name": "Ali moram pred maratonom prevoziti celo razdaljo?", "acceptedAnswer": {"@type": "Answer", "text": "Ne. Dovolj je vožnja, dolga približno tri četrtine trase, dva do tri tedne pred startom. Zadnja dva tedna so vožnje krajše."}}, {"@type": "Question", "name": "Kaj, če začnem prepozno?", "acceptedAnswer": {"@type": "Answer", "text": "Kalkulator ti to pove. Z manj kot 8 tedni do starta razmisli o krajši trasi ali o tem, da greš z mirnim tempom in več postanki."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "FORMAI", "item": "https://formai.si/"}, {"@type": "ListItem", "position": 2, "name": "Priprave na Maraton Franja: plan po tednih", "item": "https://formai.si/priprave-maraton-franja.html"}]}]}</script>
+<link rel="canonical" href="https://formai.si/priprave-maraton-franja.html"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"/>
+<meta name="theme-color" content="#0F1216"/>
+<style>
+  /* pisava je na formai.si (brez Google Fonts) */
+  @font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/Manrope-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/Manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  :root{
+  /* ==== FORMAI oblikovni sistem — dobesedno iz mockupa (29. 7. 2026) ==== */
+  --bench:#0b0e11; --bg:#0b0e11; --bg2:#080b0d;
+  --panel:#12171b; --panel2:#171d22; --panel3:#0d1216;
+  --line:#232b32; --line2:#1a2126;
+  --ink:#e9eef2; --dim:#939da6; --dim2:#606a72;
+  --sig:#62c5ee; --sigd:#38a6cf; --sig2:#ff458e; --onSig:#04161d;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  /* stara imena → iste barve */
+  --border:var(--line); --border2:var(--line2); --borderH:#333d45;
+  --text:var(--ink); --soft:#c3ccd4; --muted:var(--dim);
+  --acc:var(--sig); --accH:#9ddcf7; --acc2:var(--sigd); --accSoft:rgba(98,197,238,.14);
+  --orange:var(--sigd); --green:#5fd67a; --greenSoft:rgba(95,214,122,.13);
+  --red:var(--sig2); --redSoft:rgba(255,69,142,.13);
+  --yellow:#edbb00; --yellowSoft:rgba(237,187,0,.13);
+  --blue:var(--sig); --blueSoft:rgba(98,197,238,.13);
+  --purple:#b48cff; --purpleSoft:rgba(180,140,255,.13);
+  --radius:0px; --bc:var(--mono);
+  font-family:var(--sans);
+}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);line-height:1.65;font-size:.96875rem}
+  .wrap{max-width:760px;margin:0 auto;padding:40px 22px 60px}
+  h1{font-size:1.875rem;letter-spacing:-.02em;margin-bottom:6px}
+  .sub{color:var(--muted);margin-bottom:30px}
+  h2{font-size:1.1875rem;margin:30px 0 10px;color:var(--acc2)}
+  p,li{color:var(--muted);margin-bottom:10px}
+  li{margin-left:20px}
+  b{color:var(--text)}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin:18px 0}
+  a{color:var(--acc2)}
+  .back{display:inline-block;margin-bottom:20px;color:var(--acc2);text-decoration:none;font-weight:700}
+
+/* ===== gradniki, dobesedno iz mockupa formainamizje.html ===== */
+h1,h2,h3,h4{font-family:var(--sans);letter-spacing:-.022em}
+a{color:var(--sig);text-decoration:none}
+a:hover{color:#9ddcf7}
+/* povezave v besedilu: poleg barve še podčrtane (WCAG 1.4.1 — barva povezave proti besedilu je samo 1,4 : 1) */
+p a,li a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+.tabnav a{position:relative;font-family:var(--mono);font-size:.6875rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);padding:14px 0;display:block}
+.tabnav a:hover{color:var(--ink)}
+.tabnav a[aria-current="page"]{color:var(--ink)}
+.tabnav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--sig)}
+.k{font-family:var(--mono);font-size:.59375rem;font-weight:500;letter-spacing:.17em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.m{font-size:.78125rem;line-height:1.6;color:var(--dim)}
+.m b{color:var(--ink);font-weight:600}
+.kv{display:flex;align-items:baseline;gap:10px}
+.kv>:first-child{flex:1 1 0%;min-width:0}
+.kv>:last-child{flex:0 0 auto;white-space:nowrap}
+.n{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.p{background:var(--panel);border:1px solid var(--line)}
+.b{font-family:var(--mono);font-size:.6875rem;font-weight:500;letter-spacing:.11em;text-transform:uppercase;white-space:nowrap;padding:10px 16px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.b:hover{background:#1e252b;border-color:#333d45}
+.b.sig{background:var(--sigd);border-color:var(--sigd);color:var(--onSig)}
+.b.sig:hover{background:var(--sig);border-color:var(--sig)}
+.b.g{background:transparent;border-color:transparent;color:var(--sig);padding:10px 4px}
+.b.g:hover{background:transparent;color:#9ddcf7}
+.b.dz{border-color:rgba(255,69,142,.4);color:var(--sig2);background:transparent}
+.b.dz:hover{background:rgba(255,69,142,.09);border-color:var(--sig2)}
+.sg button{font-family:var(--mono);font-size:.65625rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:8px 15px;background:var(--panel);border:1px solid var(--line);border-left:none;color:var(--dim);cursor:pointer}
+.sg button:first-child{border-left:1px solid var(--line)}
+.sg button:hover{color:var(--ink);background:var(--panel2)}
+.sg button[data-on="1"]{background:var(--sigd);border-color:var(--sigd);color:var(--onSig)}
+input.f,textarea.f{width:100%;font-family:var(--sans);font-size:.84375rem;padding:10px 12px;background:var(--panel3);border:1px solid var(--line);color:var(--ink);outline:none}
+input.f:focus,textarea.f:focus{border-color:var(--sig)}
+input.f::placeholder{color:var(--dim2)}
+.rw{display:grid;align-items:center;column-gap:16px;border-bottom:1px solid var(--line2)}
+.rw:hover{background:var(--panel2)}
+.tg{font-family:var(--mono);font-size:.59375rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border:1px solid}
+:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+::selection{background:rgba(98,197,238,.3)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#242c33}
+::-webkit-scrollbar-track{background:var(--bench)}
+@keyframes fu{0%{opacity:0;transform:translateY(5px)}100%{opacity:1;transform:none}}
+@media(max-width:1180px){.g2{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:1100px){.hd-install{display:none}}
+@media(max-width:1000px){.g3{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:860px){.sc{overflow-x:auto}.sc .rw{min-width:680px}}
+
+/* ===== barve blagovne znamke (kot aplikacija in formai.si): temno ozadje, limeta — prej cian iz starega mockupa ===== */
+:root{--bench:#0F1216;--bg:#0F1216;--bg2:#0B0E12;--panel:#171C22;--panel2:#1E242C;--panel3:#12161B;--line:#262E37;--line2:#1E242C;
+  --ink:#F2F5F8;--dim:#A8B3BF;--dim2:#86909C;--sig:#A3E635;--sigd:#A3E635;--onSig:#0F1216;--text:var(--ink);--soft:#C9D1D9;--muted:#A8B3BF;
+  --acc:#A3E635;--accH:#C5F27A;--acc2:#A3E635;--accSoft:rgba(163,230,53,.12);--blue:#3987E5;--blueSoft:rgba(57,135,229,.13);--borderH:#333D47}
+body{-webkit-font-smoothing:antialiased}
+h2{color:var(--ink)}
+a:hover{color:#C5F27A}
+::selection{background:rgba(163,230,53,.28)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.1875rem;letter-spacing:-.01em;color:var(--ink)!important;text-decoration:none!important}
+.brand img{width:30px;height:30px;border-radius:22.4%;display:block}
+.brand b{color:#A3E635}
+.top .back{margin:0}
+.nav2{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px;font-size:.875rem}
+
+/* (v3.50) svetla tema, ko jo uporabnik izbere v aplikaciji (Videz → Svetlo ali Kot telefon) — iste barve kot aplikacija */
+:root[data-theme="light"]{color-scheme:light;--bench:#F4F6F2;--bg:#F4F6F2;--bg2:#E9EDE5;--panel:#FFFFFF;--panel2:#EEF2EA;--panel3:#F4F6F2;--line:#DCE2D8;--line2:#E3E8DF;--border:#DCE2D8;--border2:#E3E8DF;--borderH:#C9D1C4;--ink:#131A16;--text:#131A16;--soft:#3F4A44;--dim:#3F4A44;--muted:#3F4A44;--dim2:#5E6A63;--sig:#4A6F0E;--sigd:#4A6F0E;--acc:#4A6F0E;--acc2:#4A6F0E;--accH:#3A5A0A;--onSig:#FFFFFF;--accSoft:rgba(74,111,14,.12)}
+:root[data-theme="light"] .brand b{color:#4A6F0E}
+:root[data-theme="light"] a:hover{color:#3A5A0A}
+:root[data-theme="light"] ::selection{background:rgba(163,230,53,.35)}
+:root[data-theme="light"] ::-webkit-scrollbar-thumb{background:#C9D1C4}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}
+  th,td{text-align:left;vertical-align:top;padding:10px 8px;border-top:1px solid rgba(127,127,127,.25)}
+  th{font-weight:800}
+  @media (max-width:520px){table{font-size:.875rem}th,td{padding:8px 6px}}
+</style>
+<script>/* (v3.50) tema kot v aplikaciji (formai.theme): svetlo ali »kot telefon« pri svetlem telefonu */(function(){try{var t=localStorage.getItem('formai.theme');if(t==='svetlo'||(t==='samodejno'&&window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)){document.documentElement.dataset.theme='light';var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content','#F4F6F2')}}catch(e){}})()</script>
+<style>
+  .calc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0}
+  .calc label{display:block;font-size:.8125rem;color:var(--dim);font-weight:700;margin:0 0 5px}
+  .calc .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .calc input.f{border-radius:10px;font-size:1.0625rem;padding:12px 14px;font-weight:700}
+  .calc .seg{display:flex;gap:6px;margin:0 0 12px}
+  .calc .seg button{flex:1;font:inherit;font-weight:700;font-size:.8125rem;padding:10px 8px;border-radius:10px;border:1px solid var(--line);background:var(--panel3);color:var(--dim);cursor:pointer}
+  .calc .seg button[aria-pressed=true]{background:#A3E635;border-color:#A3E635;color:#0F1216}
+  .calc .big{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;margin:14px 0 2px}
+  .calc .note{font-size:.8125rem;color:var(--dim)}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  td i.z{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;vertical-align:baseline}
+  a.cta{display:inline-block;background:#A3E635;color:#0F1216;font-weight:800;padding:14px 22px;border-radius:14px;text-decoration:none;margin-top:6px}
+  .tw{overflow-x:auto}
+  #rows td{vertical-align:top;padding-top:11px;padding-bottom:11px}
+  #rows small{display:block;font-size:.75rem;color:var(--dim);font-weight:500;margin:2px 0 0 18px;line-height:1.35}
+  .calc table{font-size:.875rem}
+  .calc th.n,.calc td.n{padding-left:8px}
+  @media (max-width:520px){.calc th:nth-child(2),.calc td:nth-child(2){display:none}.calc{padding:14px}.calc td,.calc th{padding-left:4px;padding-right:4px}}
+  .calc select.f{width:100%;font-family:inherit;font-size:1rem;font-weight:700;padding:12px 14px;border-radius:10px;background:var(--panel3);border:1px solid var(--line);color:var(--ink)}
+  .res2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+  .res2 div{background:var(--panel3);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+  .res2 b{display:block;font-size:1.5rem;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .res2 span{font-size:.78125rem;color:var(--dim);font-weight:700}
+  .res2 .on{border-color:#A3E635}
+</style>
+<style>
+  h3{font-size:1.0625rem;margin:22px 0 6px}
+  .calc .days{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+  .calc .days button{font:inherit;font-weight:700;font-size:.8125rem;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel3);color:var(--dim);cursor:pointer}
+  .calc .days button[aria-pressed=true]{background:#A3E635;border-color:#A3E635;color:#0F1216}
+  .calc tr.wk td{padding-top:16px;font-weight:800;color:var(--ink);border-bottom:0}
+  .calc td.d{white-space:nowrap;color:var(--dim);font-variant-numeric:tabular-nums}
+  .calc tr.easy td{color:var(--dim)}
+  @media (max-width:520px){.calc th:nth-child(2),.calc td:nth-child(2){display:table-cell}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Priprave na Maraton Franja: plan po tednih</h1>
+  <p class="sub">Razpored do starta · ure na teden in najdaljša vožnja · brez prijave, nič se ne shrani</p>
+  <p>Koliko tednov imaš do starta, koliko ur na teden rabiš in kako dolga naj bo najdaljša vožnja? Vpiši datum, traso in koliko zdaj voziš&nbsp;— dobiš razpored po tednih: osnova, gradnja, vrh in lažja zadnja dva tedna.</p>
+  <div class="calc">
+    <div class="g">
+      <div><label for="race">Datum maratona</label><input class="f" id="race" type="date" value="2027-06-13"/></div>
+      <div><label for="km">Trasa</label><select class="f" id="km"><option value="156">veliki, 156 km</option><option value="97">mali, 97 km</option></select></div>
+      <div><label for="hrs">Zdaj vozim (ur na teden)</label><input class="f" id="hrs" inputmode="decimal" autocomplete="off" placeholder="4"/></div>
+      <div><label for="lng">Moja najdaljša vožnja zadnji mesec (km)</label><input class="f" id="lng" inputmode="numeric" autocomplete="off" placeholder="50"/></div>
+    </div>
+    <p class="note" style="margin-top:10px">Datum je predviden (običajno drugi vikend junija)&nbsp;— točnega preveri pri organizatorju na <a href="https://franja.org" rel="noopener">franja.org</a> in ga tu popravi.</p>
+    <div id="out" hidden>
+      <div class="res2"><div class="on"><b id="r1"></b><span>tednov do starta</span></div><div><b id="r2"></b><span>največ ur v tednu</span></div><div><b id="r3"></b><span>najdaljša vožnja pred startom</span></div><div><b id="r4"></b><span>ocena časa na trasi</span></div></div>
+      <p class="note" id="warn" style="margin-top:12px"></p>
+      <div class="tw" style="margin-top:8px"><table><thead><tr><th>Teden od</th><th>Faza</th><th class="n">Ur</th><th class="n">Dolga</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <a class="cta" href="/?utm_source=franja">Naj mi FORMAI sestavi vsak teden posebej&nbsp;→</a>
+      <p class="note" style="margin-top:8px">FORMAI iz teh faz sestavi konkretne treninge po tvojih dnevih, jih prilagodi, ko kaj izpustiš, in za vsak dan pove, koliko pojesti. Osnovna je brezplačna, brez kartice.</p>
+    </div>
+  </div>
+  <h2>Kaj pomenijo faze</h2>
+  <p><b>Osnova:</b> večinoma lahke vožnje v&nbsp;pogovornem tempu, vsak teden malo več ur. <b>Gradnja:</b> dolga vožnja raste, enkrat ali dvakrat na teden dodaš daljše odseke v&nbsp;tempu ali klance. <b>Vrh:</b> najdaljše vožnje in največ ur. <b>Zmanjšanje:</b> zadnja dva tedna manj ur in krajše vožnje, da prideš na start spočit.</p>
+  <h2>Zakaj je vsak četrti teden lažji</h2>
+  <p>Telo ne napreduje med vožnjo, ampak med počitkom po njej. Tri tedne dodajaš, četrti teden voziš približno tretjino manj&nbsp;— potem greš naprej z&nbsp;višje ravni.</p>
+  <h2>Kako dolga naj bo najdaljša vožnja</h2>
+  <p>Približno tri četrtine razdalje maratona, dva do tri tedne pred startom. Za veliki maraton to pomeni okoli 120&nbsp;km, za mali okoli 75&nbsp;km. Cele razdalje pred maratonom ni treba prevoziti.</p>
+  <h2>Hrana in pijača na dolgi vožnji</h2>
+  <p>Na vožnjah, daljših od ure in pol, jej od prve ure naprej: pogosto se priporoča 60 do 90&nbsp;g ogljikovih hidratov na uro in požirek pijače vsakih 10 do 15 minut. To vadi na treningih, ne prvič na maratonu. Koliko rabiš ti, izračuna <a href="kalkulator-kalorij-trening.html">kalkulator kalorij za dan s&nbsp;treningom</a>.</p>
+  <h2>Pogosta vprašanja</h2>
+  <h3>Koliko tednov prej moram začeti?</h3>
+  <p>Kdor že vozi 3 do 4 ure na teden, se na mali maraton pripravi v&nbsp;10 do 12 tednih, na velikega v&nbsp;16 do 20. Kdor začenja skoraj iz nič, naj si vzame kakšen mesec več.</p>
+  <h3>Koliko ur na teden rabim?</h3>
+  <p>Za mali maraton večini zadošča 5 do 7 ur v&nbsp;najtežjih tednih, za velikega 8 do 12. Pomembnejše od enega rekordnega tedna je, da voziš redno več mesecev.</p>
+  <h3>Ali moram pred maratonom prevoziti celo razdaljo?</h3>
+  <p>Ne. Dovolj je vožnja, dolga približno tri četrtine trase, dva do tri tedne pred startom. Zadnja dva tedna so vožnje krajše.</p>
+  <h3>Kaj, če začnem prepozno?</h3>
+  <p>Kalkulator ti to pove. Z&nbsp;manj kot 8 tedni do starta razmisli o&nbsp;krajši trasi ali o&nbsp;tem, da greš z&nbsp;mirnim tempom in več postanki.</p>
+  <p class="note" style="color:var(--dim);font-size:.875rem">Usmeritev, ne zdravniški nasvet. Če imaš težave s srcem, sklepi ali drugo zdravstveno stanje, se pred začetkom posvetuj z&nbsp;zdravnikom. Ob bolečini v&nbsp;prsih, omotici ali ostri bolečini v&nbsp;sklepu prenehaj.</p>
+  <p style="margin-top:30px"><a href="/">FORMAI</a> · <a href="plan-teka-5-km.html">Plan teka do 5 km</a> · <a href="priprave-maraton-franja.html">Priprave na Franjo</a> · <a href="kalkulator-kalorij-trening.html">Kalkulator kalorij</a> · <a href="kalkulator-ftp-cone.html">Kalkulator con FTP</a> · <a href="zasebnost.html">Zasebnost</a> · <a href="pogoji.html">Pogoji</a></p>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i)}, ids=['race','km','hrs','lng'];
+  function num(v){var x=parseFloat(String(v).replace(',','.'));return isFinite(x)?x:null}
+  function d2(d){return d.getDate()+'. '+(d.getMonth()+1)+'.'}
+  function draw(){
+    var p=($('race').value||'').split('-'), km=+$('km').value, h0=num($('hrs').value), l0=num($('lng').value);
+    if(p.length!==3||h0==null||h0<0||h0>30){$('out').hidden=true;return}
+    var race=new Date(+p[0],+p[1]-1,+p[2]), now=new Date(), t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    var mon=new Date(t0);mon.setDate(mon.getDate()-((mon.getDay()+6)%7));
+    var wk=Math.floor((race-mon)/6048e5);
+    if(wk<1||wk>60){$('out').hidden=true;return}
+    var cap=km>100?12:7.5, need=km>100?8:5, start=Math.max(1.5,h0), peak=Math.min(cap,Math.max(need,start*1.6));
+    var longT=Math.round(km*0.77/5)*5, l=Math.max(20,l0==null?Math.round(start*9):l0), tot=wk+1, n=Math.min(tot,26), skip=tot-n;
+    var taper=n>=6?2:1, vrh=n>=10?3:n>=6?2:1, build=Math.max(0,Math.min(8,n-taper-vrh-(n>=14?4:0))), base=Math.max(0,n-taper-vrh-build);
+    var rows='', maxH=0, maxL=0, prev=start;
+    for(var i=0;i<n;i++){
+      var d=new Date(mon);d.setDate(d.getDate()+(skip+i)*7);
+      var left=n-i, ph=left<=taper?'zmanjšanje':left<=taper+vrh?'vrh':left<=taper+vrh+build?'gradnja':'osnova';
+      var prog=(i+1)/Math.max(1,n-taper), tgt=start+(peak-start)*Math.min(1,prog), easy=ph!=='zmanjšanje'&&(i%4===3)&&left>taper+1;
+      tgt=Math.min(tgt,prev*1.12+0.25);if(ph!=='zmanjšanje'&&!easy)prev=tgt;   // največ ~12 % več na teden
+      var top=Math.max(prev,start);
+      var hrs=ph==='zmanjšanje'?(left===1?top*0.45:top*0.7):easy?tgt*0.7:tgt;
+      var lg=ph==='zmanjšanje'?(left===1?Math.min(40,longT*0.3):longT*0.55):easy?(l+(longT-l)*Math.min(1,prog))*0.7:l+(longT-l)*Math.min(1,prog);
+      if(left===1)ph='teden maratona';
+      hrs=Math.round(hrs*2)/2;lg=Math.round(lg/5)*5;if(hrs>maxH)maxH=hrs;if(lg>maxL&&left>1)maxL=lg;
+      rows+='<tr'+(easy?' class="easy"':'')+'><td class="d">'+d2(d)+'</td><td>'+ph+(easy?' · lažji teden':'')+'</td><td class="n">'+String(hrs).replace('.',',')+' h</td><td class="n">'+(left===1?'maraton':lg+' km')+'</td></tr>';
+    }
+    $('rows').innerHTML=rows;
+    $('r1').textContent=wk;$('r2').textContent=String(maxH).replace('.',',')+' h';$('r3').textContent=maxL+' km';
+    var v=km>100?(peak>=10?29:26):(peak>=6?26:23), t=km/v, hh=Math.floor(t), mm=Math.round((t-hh)*60/5)*5;if(mm===60){hh++;mm=0}
+    $('r4').textContent='~'+hh+' h '+('0'+mm).slice(-2);
+    var w='';
+    if(skip>0)w='Do starta je še '+wk+' tednov. Razpored pokrije zadnjih 26; do '+d2(new Date(mon.getFullYear(),mon.getMonth(),mon.getDate()+skip*7))+' vozi redno, kot zdaj.';
+    else if(wk<8)w='Do starta je manj kot 8 tednov. Ur ne dvigaj hitreje, kot kaže tabela — razmisli o krajši trasi ali o mirnem tempu z več postanki.';
+    else if(maxL<longT)w='Najdaljša vožnja ne doseže '+longT+' km, ker je do starta premalo tednov za varen dvig. Na maratonu vozi mirno in redno jej.';
+    else w='Ocena časa velja za vožnjo v skupini po ravnini z vzponi trase; veter in postanki jo podaljšajo.';
+    $('warn').textContent=w;$('out').hidden=false
+  }
+  ids.forEach(function(i){$(i).addEventListener('input',draw);$(i).addEventListener('change',draw)});draw()
+})();
+</script>
+</main>
+</body>
+</html>
