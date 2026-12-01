@@ -6,8 +6,8 @@ on:
 permissions:
   contents: write
 env:
-  ID: 1uNW4wjffP3b5n7kNiEa3zLX0Po6lZhns
-  SHA: ff617eb4f9ef760902b03fd4c97bbbff0f2d6c8d3b3f4897ef01b530606dd513
+  ID: 1Qa0vZlwvWrzWDHVTHhYhm_Gv9ebrDI9o
+  SHA: d5221084e3e01ef592d494358a4e22263aa45c7ce27d38199829e258df1d7e49
 jobs:
   objava:
     runs-on: ubuntu-latest
