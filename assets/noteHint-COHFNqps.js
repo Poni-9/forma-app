@@ -1,0 +1,1 @@
+import{t as e}from"./index-C-ew3rKS.js";const r={kolo:e("Npr. veter v prsi, noge težke od včeraj …"),tek:e("Npr. vroče, desno koleno čutim …"),pohod:e("Npr. strm vzpon, kolena pri spustu …"),moc:e("Npr. počep je šel lažje, rama boli …"),plavanje:e("Npr. ramena utrujena, dihanje lažje …"),drugo:e("Npr. kako je šlo …")};export{r as N};
