@@ -6,8 +6,8 @@ on:
 permissions:
   contents: write
 env:
-  ID: 111JKEwhA5LfS890oBMx_6oKA2ka2O19_
-  SHA: defccdf2ccbbd9a738f2c4e63b95c52f72ee4df8f9e0c5a942fc69a7ce6960a6
+  ID: 1SeSxwYQSe2CijNxX-Np6YOb6-feWZzQl
+  SHA: 7c5bf1f3ab29cc319b6671fc07c981ec29dc33a833438f3e93c03dbdc10e3490
 jobs:
   objava:
     runs-on: ubuntu-latest
@@ -22,6 +22,6 @@ jobs:
           test -f googleac28b8b3118cc9e4.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets vaje index.html sw.js landing-en.json landing-de.json
-          git diff --cached --quiet || git commit -m "objava prek Actions (zip $ID)"
+          git add assets index.html sw.js landing-en.json landing-de.json
+          git diff --cached --quiet || git commit -m "objava 3.79.28 prek Actions (zip $ID)"
           git push
