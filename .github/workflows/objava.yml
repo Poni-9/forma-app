@@ -6,8 +6,7 @@ on:
 permissions:
   contents: write
 env:
-  ID: 1FufPT6F8GsWuM0TCplAv_PMI-zm9RcnB
-  SHA: d8761580dd54bc16b38796660a429588f52153cafff1f7518d83e63ec37ba23f
+  DELI: " 1VT8nLDNE-uN5sMajvGKafQjmT46TmQa6:ce54bd3f77790fbfffc5911ed30b1b5a561331a3152ec27b5f909beb642933bf 1PIdeo3t7cCvmU-0djgwsbxNLRs_KCclr:26a581c7bad4689b1aa2dd3f50620fda1ea5b64d1a989c8c2b0187e925ef7b43 1B6F2jL4ypymbvKTaaMGrBE6DwfVoyr7a:f2dac51ebebd50c9e0b8b5dd561c73844881b8a0b1d15daf1054866b9ca9b0f5 1yMKAzqkRyLNSX_h9NyKUHCY-bkf0Uni-:2beab78c4963e15c343bf72ac4083ef73c76ddac16aa17bc2d469c7dd0dbfc97"
 jobs:
   objava:
     runs-on: ubuntu-latest
@@ -15,13 +14,15 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           set -euo pipefail
-          curl -fsSL -o p.zip "https://drive.usercontent.google.com/download?id=$ID&export=download&confirm=t"
-          echo "$SHA  p.zip" | sha256sum -c -
-          unzip -o -q p.zip -d .
-          rm p.zip
+          for d in $DELI; do
+            curl -fsSL -o p.zip "https://drive.usercontent.google.com/download?id=${d%%:*}&export=download&confirm=t"
+            echo "${d##*:}  p.zip" | sha256sum -c -
+            unzip -o -q p.zip -d .
+            rm p.zip
+          done
           test -f googleac28b8b3118cc9e4.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets vaje index.html sw.js landing-en.json landing-de.json
-          git diff --cached --quiet || git commit -m "objava 3.79.30 prek Actions (zip $ID)"
+          git add assets index.html landing-de.json landing-en.json sw.js telo vaje workbox-bed93446.js 
+          git diff --cached --quiet || git commit -m "objava 3.80.0 prek Actions"
           git push
