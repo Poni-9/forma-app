@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 env:
-  DELI: " 11VWvrsyYKB9gsYXzcpU520XncOFViZIb:f4bfd914f161c92ef4c05dce8f707a5f0ef83c934430fd8346036493863e60ef"
+  DELI: " 1FjJMQbU93IGQHg-66_B4wH8IPDNlcXQy:5feaeecab3189e43946b59e98673441f530daafbc5f8d352e98ecbeebb1eec40"
 jobs:
   objava:
     runs-on: ubuntu-latest
@@ -24,5 +24,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets index.html sw.js 
-          git diff --cached --quiet || git commit -m "objava 3.83.1 prek Actions"
+          git diff --cached --quiet || git commit -m "objava 3.84.0 prek Actions"
           git push
